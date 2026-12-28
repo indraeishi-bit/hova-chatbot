@@ -1,0 +1,14 @@
+const { KORPUS } = require('../src/js/korpus.js'); const { PengenalMaksud } = require('../src/js/nlp.js'); const { metrik, NaiveBayes, semua } = require('./evaluasi_nlp.js'); const UJI = require('./data_uji.js');
+const bi = t => { const s = t.toLowerCase().replace(/[^a-z0-9 ]/g, ''), o = new Set(); for (let i = 0; i < s.length - 1; i++) o.add(s.slice(i, i + 2)); return o; };
+const mirip = (a, b) => { const A = bi(a), B = bi(b); let n = 0; A.forEach(x => B.has(x) && n++); return 2 * n / (A.size + B.size || 1); };
+const t0 = Date.now(); const m = new PengenalMaksud(KORPUS); const lama = Date.now() - t0; const nb = new NaiveBayes(KORPUS);
+const jalan = M => Object.entries(UJI).flatMap(([k, d]) => d.map(t => { const h = M.kenali(t, new Date(2026, 11, 26, 10)); return { k, t, p: h.intent, y: h.yakin, e: h.entitas }; }));
+const a = jalan(m), b = jalan(nb), ma = metrik(a), mb = metrik(b);
+const sim = a.map(x => Math.max(...semua.map(s => mirip(x.t, s.t))));
+console.log('latih ms', lama, 'kosakata', m.kosakata.size, 'uji', ma.n, 'LogReg', ma.akurasi.toFixed(3), ma.makroF1.toFixed(3), 'NB', mb.akurasi.toFixed(3), mb.makroF1.toFixed(3));
+console.log('kemiripan maks rata2', (sim.reduce((x, y) => x + y, 0) / sim.length).toFixed(2), 'identik', sim.filter(x => x > 0.95).length);
+for (const th of [0.4, 0.45, 0.5, 0.55, 0.6]) { const dj = a.filter(x => x.y >= th); console.log('ambang', th, 'dijawab', dj.length, 'benar', dj.filter(x => x.p === x.k).length, 'akurasi jawaban', (dj.filter(x => x.p === x.k).length / dj.length).toFixed(3)); }
+if (process.argv.includes('-v')) { a.filter(x => x.k !== x.p).forEach(x => console.log('  salah', x.k, '->', x.p, x.y.toFixed(2), '|', x.t)); ma.per.forEach(x => console.log(x.k, x.n, x.pr.toFixed(2), x.rc.toFixed(2), x.f1.toFixed(2))); }
+if (process.argv.includes('-e')) a.filter(x => Object.values(x.e).some(v => Array.isArray(v) ? v.length : v)).forEach(x => console.log(x.t, '=>', JSON.stringify(Object.fromEntries(Object.entries(x.e).filter(([, v]) => Array.isArray(v) ? v.length : v)))));
+const cvA = require('./evaluasi_nlp.js').cv(PengenalMaksud), mc = metrik(cvA), mcb = metrik(require('./evaluasi_nlp.js').cv(NaiveBayes)); const d = a.filter(x => x.y >= 0.45), dc = cvA.filter(x => x.y >= 0.45);
+require('fs').writeFileSync(__dirname + '/hasil_nlp.json', JSON.stringify({ latih: semua.length, uji: ma.n, kosakata: m.kosakata.size, cv: { logreg: mc.akurasi, nb: mcb.akurasi, f1: mc.makroF1, f1nb: mcb.makroF1 }, ujiTerpisah: { logreg: ma.akurasi, f1: ma.makroF1, nb: mb.akurasi, f1nb: mb.makroF1 }, ambang: { dijawab: d.length, benar: d.filter(x => x.p === x.k).length, cvDijawab: dc.length, cvBenar: dc.filter(x => x.p === x.k).length }, per: ma.per, salah: a.filter(x => x.k !== x.p).map(x => [x.t, x.k, x.p, +x.y.toFixed(2)]), kemiripan: sim.reduce((x, y) => x + y, 0) / sim.length }, null, 1));

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOVA, asisten pelanggan dealer motor (prototipe)</title>
+<meta name="claude:search" content="Prototipe chatbot HOVA untuk pelanggan dealer motor, berbahasa Indonesia. Pengguna mengetik bebas atau memilih menu untuk melihat harga motor, simulasi cicilan, diskon brosur, syarat kredit, status SPK, dan booking servis. Tampilan percakapan dengan kartu hasil merah dan hitam, bisa dipakai di HP. Tugas kuliah Sistem Informasi, data pelanggan sintetis.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <div class="tirai" id="tirai" hidden></div>
+  <aside id="laci" aria-label="Menu layanan">
+    <div class="merek">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 10h40v23H22L12 42v-9H4z"/><path class="isi" d="M13 17h5v4h12v-4h5v11h-5v-3H18v3h-5z"/></svg>
+      <div><b>HOVA</b><span>Asisten pelanggan</span></div>
+      <button class="ikon tutup" id="tutupLaci" aria-label="Tutup menu"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <nav id="menu"></nav>
+    <div class="kaki">
+      <label class="saklar"><input type="checkbox" id="saklarAI"><i></i><span>Tampilkan cara HOVA memahami pesan</span></label>
+      <p><b>Mode simulasi.</b> Prototipe tugas kuliah, bukan layanan resmi dealer. Data SPK dan booking adalah contoh.</p>
+      <button class="polos" id="hapusData">Hapus booking di perangkat ini</button>
+    </div>
+  </aside>
+  <main>
+    <header>
+      <button class="ikon bukaLaci" id="bukaLaci" aria-label="Buka menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+      <div class="judul"><h1>HOVA</h1><p id="kondisi" role="status">Menyiapkan model bahasa</p></div>
+      <button class="ikon" id="tema" aria-label="Ganti tema terang atau gelap"><svg viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></button>
+      <button class="tombol garis" id="reset">Reset chat</button>
+    </header>
+    <section id="alur" aria-live="polite" aria-label="Percakapan" tabindex="0"></section>
+    <footer>
+      <div class="cepat" id="cepat"></div>
+      <form id="kirim"><label class="sr" for="pesan">Ketik pesan</label>
+        <input id="pesan" autocomplete="off" maxlength="300" placeholder="Contoh: cicilan beat dp 3 juta 35 bulan">
+        <button class="tombol utama" type="submit" aria-label="Kirim pesan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><span>Kirim</span></button>
+      </form>
+    </footer>
+  </main>
+</div>
+<script src="js/data.js"></script>
+<script src="js/korpus.js"></script>
+<script src="js/nlp.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

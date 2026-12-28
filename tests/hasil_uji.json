@@ -1,0 +1,252 @@
+{
+ "tanggal": "2026-12-26T04:45:33.941Z",
+ "lulus": 35,
+ "total": 35,
+ "hasil": [
+  {
+   "kode": "F01",
+   "fitur": "Umum",
+   "skenario": "Halaman dibuka tanpa koneksi internet",
+   "ok": true,
+   "nyata": "Halo, saya HOVA. Saya membantu pelanggan Honda Bintang Motor Bandung mengecek harga, cicilan, diskon brosur, syarat kredit, status SPK, dan booking servis. Ketik pertanyaan seperti biasa, misalnya cicilan scoopy dp 4 juta 29 bulan, atau pilih menu di bawah. 11"
+  },
+  {
+   "kode": "F02",
+   "fitur": "Sapaan",
+   "skenario": "Ketik \"halo hova\"",
+   "ok": true,
+   "nyata": "Halo, saya HOVA. Saya membantu pelanggan Honda Bintang Motor Bandung mengecek harga, cicilan, diskon brosur, syarat kredit, status SPK, dan booking servis. Ketik pertanyaan seperti biasa, misalnya cicilan scoopy dp 4 juta 29 bulan, atau pilih menu di bawah. 11"
+  },
+  {
+   "kode": "F03",
+   "fitur": "Info harga",
+   "skenario": "Ketik \"daftar harga motor\"",
+   "ok": true,
+   "nyata": "Harga motor Tipe Harga OTR Honda BeAT CBS Matic, periode 1 Juli 2026 Rp19.675.000 DP mulai Rp2.000.000 Honda Scoopy Energetic & Fashion Matic, periode 1 April 2026 Rp23.975.000 DP mulai Rp2.400.000 Honda All New Vario 125 CBS Matic, periode 1 Juli 2026 Rp25.15"
+  },
+  {
+   "kode": "F04",
+   "fitur": "Info harga",
+   "skenario": "Ketik \"scoopy otr nya berapaan\"",
+   "ok": true,
+   "nyata": "Honda Scoopy Energetic & Fashion Rp23.975.000 Harga OTR price list 1 April 2026 Kategori Matic DP minimum Rp2.400.000 Cicilan pada DP minimum, 35 bulan Rp1.126.000 Hitung cicilan Cek diskon brosur 11.45"
+  },
+  {
+   "kode": "F05",
+   "fitur": "Info harga",
+   "skenario": "Ketik \"mau tau harga vario yg 125 dong\"",
+   "ok": true,
+   "nyata": "Honda All New Vario 125 CBS Rp25.150.000 Harga OTR price list 1 Juli 2026 Kategori Matic DP minimum Rp2.600.000 Cicilan pada DP minimum, 35 bulan Rp1.149.000 Hitung cicilan Cek diskon brosur 11.45"
+  },
+  {
+   "kode": "F06",
+   "fitur": "Simulasi cicilan",
+   "skenario": "Ketik \"klo dp 3jt beat cicilan nya brp yg 35 bln\"",
+   "ok": true,
+   "nyata": "Honda BeAT CBS, cicilan per bulan Rp893.000 selama 35 bulan Harga OTR Rp19.675.000 Uang muka (DP) Rp3.000.000 Pokok yang dibiayai Rp16.675.000 Total bayar (DP + cicilan) Rp34.255.000 Sumber: tabel price list FIFGROUP, periode 1 Juli 2026. Angka ini perkiraan, "
+  },
+  {
+   "kode": "F07",
+   "fitur": "Simulasi cicilan",
+   "skenario": "Lanjutan \"kalau 23 bulan?\" (motor dan DP diingat)",
+   "ok": true,
+   "nyata": "Honda BeAT CBS, cicilan per bulan Rp1.142.000 selama 23 bulan Harga OTR Rp19.675.000 Uang muka (DP) Rp3.000.000 Pokok yang dibiayai Rp16.675.000 Total bayar (DP + cicilan) Rp29.266.000 Sumber: tabel price list FIFGROUP, periode 1 Juli 2026. Angka ini perkiraan"
+  },
+  {
+   "kode": "F08",
+   "fitur": "Simulasi cicilan",
+   "skenario": "Ketik \"vario 160 dp 6 juta tenor 29\"",
+   "ok": true,
+   "nyata": "Honda All New Vario 160 ABS, cicilan per bulan Rp1.478.000 selama 29 bulan Harga OTR Rp31.625.000 Uang muka (DP) Rp6.000.000 Pokok yang dibiayai Rp25.625.000 Total bayar (DP + cicilan) Rp48.862.000 Sumber: tabel price list FIFGROUP, periode 1 Juni 2026. Angka "
+  },
+  {
+   "kode": "F09",
+   "fitur": "Simulasi cicilan",
+   "skenario": "PCX DP Rp5.050.000 (di antara baris tabel), 35 bulan",
+   "ok": true,
+   "nyata": "Honda PCX 160 CBS, cicilan per bulan Rp1.483.000 selama 35 bulan Harga OTR Rp34.400.000 Uang muka (DP) Rp5.000.000 Pokok yang dibiayai Rp29.400.000 Total bayar (DP + cicilan) Rp56.905.000 DP Rp5.050.000 memakai baris tabel Rp5.000.000. Sumber: tabel price list"
+  },
+  {
+   "kode": "F10",
+   "fitur": "Simulasi cicilan",
+   "skenario": "DP di bawah minimum (Scoopy Rp1.000.000)",
+   "ok": true,
+   "nyata": "DP minimum Honda Scoopy Energetic & Fashion adalah Rp2.400.000."
+  },
+  {
+   "kode": "F11",
+   "fitur": "Simulasi cicilan",
+   "skenario": "DP di atas tabel (BeAT Rp16.000.000)",
+   "ok": true,
+   "nyata": "DP tertinggi di tabel Honda BeAT CBS adalah Rp14.600.000. Untuk DP lebih besar, hubungi admin."
+  },
+  {
+   "kode": "F12",
+   "fitur": "Simulasi cicilan",
+   "skenario": "Ketik \"cicilan 900 ribuan bisa dapet motor apa\"",
+   "ok": true,
+   "nyata": "Cicilan sampai Rp900.000 per bulan DP paling kecil agar cicilan 35 bulan tidak lewat dari angka itu: Tipe DP mulai Cicilan Honda BeAT CBS Rp2.800.000 Rp900.000 Honda Scoopy Energetic & Fashion Rp7.700.000 Rp896.000 Honda All New Vario 125 CBS Rp8.300.000 Rp899"
+  },
+  {
+   "kode": "F13",
+   "fitur": "Diskon brosur",
+   "skenario": "Ketik \"di brosur beat nya 18.900.000, itu diskon brp?\"",
+   "ok": true,
+   "nyata": "Potongan Honda BeAT CBS Rp775.000 3,9% dari harga normal Harga normal (OTR) Rp19.675.000 Harga di brosur Rp18.900.000 Cicilan HOVA dihitung dari harga OTR, bukan harga brosur. Syarat promo perlu dikonfirmasi ke admin. Hitung kredit Tanya promo ini 11.45"
+  },
+  {
+   "kode": "F14",
+   "fitur": "Diskon brosur",
+   "skenario": "Harga brosur lebih tinggi dari OTR",
+   "ok": true,
+   "nyata": "Harga brosur Rp21.000.000 lebih tinggi dari OTR Honda BeAT CBS (Rp19.675.000). Periksa lagi angka atau tipenya."
+  },
+  {
+   "kode": "F15",
+   "fitur": "Panduan pengajuan",
+   "skenario": "Ketik \"syarat kredit apa saja\"",
+   "ok": true,
+   "nyata": "Cara mengajukan kredit Pilih motor dan cek harga Lihat harga OTR di katalog. OTR adalah harga price list sebelum promo. Simulasikan DP dan tenor DP minimum berbeda tiap tipe. Tenor pada tabel FIF: 11, 17, 23, 29, atau 35 bulan. Siapkan lima berkas Lengkapi ber"
+  },
+  {
+   "kode": "F16",
+   "fitur": "Status SPK",
+   "skenario": "SPK-002 dengan nama Budi Santoso",
+   "ok": true,
+   "nyata": "SPK-002 Sedang survei Pengajuan dicatat Berkas diperiksa Survei leasing Disetujui Serah terima Unit Honda PCX 160 CBS Leasing Adira Siapkan surat keterangan domisili untuk petugas survei. Tanya admin 11.45"
+  },
+  {
+   "kode": "F17",
+   "fitur": "Status SPK",
+   "skenario": "SPK-002 dengan nama yang salah",
+   "ok": true,
+   "nyata": "Data tidak cocok. Periksa kembali kode dan data yang Anda isi."
+  },
+  {
+   "kode": "F18",
+   "fitur": "Status SPK",
+   "skenario": "Lima kali verifikasi salah berturut-turut",
+   "ok": true,
+   "nyata": "Terlalu banyak percobaan. Coba lagi satu menit lagi atau hubungi admin."
+  },
+  {
+   "kode": "F19",
+   "fitur": "Booking servis",
+   "skenario": "Ketik \"besok bisa servis ga kak jam 9 pagi\" saat jam 09.00 penuh",
+   "ok": true,
+   "nyata": "Jam 09.00 pada Minggu, 27 Desember 2026 sudah penuh. Pilih jam lain yang masih tersedia. Nama pemilik Nomor polisi Tipe motor Honda BeAT CBS Honda Scoopy Energetic & Fashion Honda All New Vario 125 CBS Honda All New Vario 160 ABS Honda PCX 160 CBS Honda CB 150"
+  },
+  {
+   "kode": "F20",
+   "fitur": "Booking servis",
+   "skenario": "Nomor polisi tidak valid",
+   "ok": true,
+   "nyata": "Format nomor polisi belum benar. Contoh: D 1234 ABC."
+  },
+  {
+   "kode": "F21",
+   "fitur": "Booking servis",
+   "skenario": "Booking lusa jam 10.00 dengan data lengkap",
+   "ok": true,
+   "nyata": "Booking tersimpan. Tunjukkan kode ini saat datang ke bengkel. Kode booking BK-261228-001 Terjadwal Jadwal Senin, 28 Desember 2026, 10.00 WIB Tempat servis Pit 1 Motor Honda BeAT CBS Nomor polisi D 1234 ABC Servis Servis berkala KPB (gratis) Perkiraan lama 60 m"
+  },
+  {
+   "kode": "F22",
+   "fitur": "Booking servis",
+   "skenario": "Nomor polisi sama pada tanggal yang sama",
+   "ok": true,
+   "nyata": "Nomor polisi D 1234 ABC sudah punya booking pada tanggal itu."
+  },
+  {
+   "kode": "F23",
+   "fitur": "Cek booking",
+   "skenario": "Halaman dimuat ulang, lalu cek kode booking tadi",
+   "ok": true,
+   "nyata": "Status booking BK-261228-001 Terjadwal Jadwal Senin, 28 Desember 2026, 10.00 WIB Tempat servis Pit 1 Motor Honda BeAT CBS Nomor polisi D 1234 ABC Servis Servis berkala KPB (gratis) Perkiraan lama 60 menit 11.45"
+  },
+  {
+   "kode": "F24",
+   "fitur": "Cek booking",
+   "skenario": "Kode benar tetapi nomor polisi salah",
+   "ok": true,
+   "nyata": "Data tidak cocok. Periksa kembali kode dan data yang Anda isi."
+  },
+  {
+   "kode": "F25",
+   "fitur": "Pengingat servis",
+   "skenario": "Ketik \"ntar diingetin ga kalo udah waktunya servis\"",
+   "ok": true,
+   "nyata": "Pengingat servis HOVA mengingatkan dua kali: sehari sebelum jadwal servis, dan 3 bulan setelah servis untuk servis berkala berikutnya. Minggu, 27 Desember 2026 Besok jadwal servis Anda Minggu, 28 Maret 2027 Waktunya servis berkala Untuk booking BK-261228-001, "
+  },
+  {
+   "kode": "F26",
+   "fitur": "Hubungi admin",
+   "skenario": "Ketik \"harga supra x berapa\" (tipe di luar data)",
+   "ok": true,
+   "nyata": "SUPRA X belum ada di data HOVA. Admin bisa membantu harga dan ketersediaannya. Chat admin di WhatsApp Lihat tipe yang tersedia 11.45"
+  },
+  {
+   "kode": "F27",
+   "fitur": "Di luar layanan",
+   "skenario": "Ketik \"kampas rem beat ready ga\"",
+   "ok": true,
+   "nyata": "Itu belum bisa saya jawab. HOVA hanya melayani harga motor, simulasi kredit, diskon brosur, syarat pengajuan, status SPK, dan booking servis. Tanya admin Lihat menu 11.45"
+  },
+  {
+   "kode": "F28",
+   "fitur": "Tanya balik",
+   "skenario": "Pesan kurang jelas: \"tahapnya gimana dari daftar sampe motor turun\"",
+   "ok": true,
+   "nyata": "Saya belum yakin maksudnya. Apakah tentang salah satu ini? Info produk dan harga Cek status SPK Panduan persyaratan dan pengajuan Tanya admin 11.45"
+  },
+  {
+   "kode": "F29",
+   "fitur": "Penjelasan AI",
+   "skenario": "Sakelar penjelasan AI dinyalakan, lalu kirim pesan",
+   "ok": true,
+   "nyata": "Cara HOVA memahami pesan ini Simulasi cicilan 100% Panduan persyaratan dan pengajuan 0% Info produk dan harga 0% Kata kunci: kredit, [tenor], [motor], dp, [uang] Data yang terbaca: motor: Honda Scoopy Energetic & Fashion; uang: Rp5.000.000; tenor: 17 bulan Kep"
+  },
+  {
+   "kode": "F30",
+   "fitur": "Keamanan",
+   "skenario": "Pesan berisi kode HTML/skrip",
+   "ok": true,
+   "nyata": "aman, tampil sebagai teks"
+  },
+  {
+   "kode": "F31",
+   "fitur": "Umum",
+   "skenario": "Ganti tema dan Reset chat",
+   "ok": true,
+   "nyata": "Halo, saya HOVA. Saya membantu pelanggan Honda Bintang Motor Bandung mengecek harga, cicilan, diskon brosur, syarat kredit, status SPK, dan booking servis. Ketik pertanyaan seperti biasa, misalnya cicilan scoopy dp 4 juta 29 bulan, atau pilih menu di bawah. 11"
+  },
+  {
+   "kode": "F32",
+   "fitur": "Umum",
+   "skenario": "Layar 360 px dan 1280 px tanpa geser ke samping",
+   "ok": true,
+   "nyata": "360/360 1280/1280"
+  },
+  {
+   "kode": "F33",
+   "fitur": "Data",
+   "skenario": "Semua sel tabel cicilan dibandingkan dengan price list",
+   "ok": true,
+   "nyata": "6075 sel cocok, 0 beda"
+  },
+  {
+   "kode": "F34",
+   "fitur": "Privasi",
+   "skenario": "Hapus booking di perangkat ini",
+   "ok": true,
+   "nyata": "0 data"
+  },
+  {
+   "kode": "F35",
+   "fitur": "Umum",
+   "skenario": "Tidak ada galat JavaScript selama pengujian",
+   "ok": true,
+   "nyata": "0 galat"
+  }
+ ]
+}

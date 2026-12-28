@@ -1,0 +1,160 @@
+{
+ "latih": 910,
+ "uji": 120,
+ "kosakata": 2893,
+ "cv": {
+  "logreg": 0.945054945054945,
+  "nb": 0.9131868131868132,
+  "f1": 0.9476514403141251,
+  "f1nb": 0.9161515989024945
+ },
+ "ujiTerpisah": {
+  "logreg": 0.9333333333333333,
+  "f1": 0.9313979392926762,
+  "nb": 0.9083333333333333,
+  "f1nb": 0.9029497670945039
+ },
+ "ambang": {
+  "dijawab": 115,
+  "benar": 112,
+  "cvDijawab": 880,
+  "cvBenar": 846
+ },
+ "per": [
+  {
+   "k": "salam",
+   "n": 10,
+   "pr": 0.9,
+   "rc": 0.9,
+   "f1": 0.9
+  },
+  {
+   "k": "harga",
+   "n": 10,
+   "pr": 0.9090909090909091,
+   "rc": 1,
+   "f1": 0.9523809523809523
+  },
+  {
+   "k": "simulasi",
+   "n": 10,
+   "pr": 0.9090909090909091,
+   "rc": 1,
+   "f1": 0.9523809523809523
+  },
+  {
+   "k": "diskon",
+   "n": 10,
+   "pr": 1,
+   "rc": 1,
+   "f1": 1
+  },
+  {
+   "k": "panduan",
+   "n": 10,
+   "pr": 0.875,
+   "rc": 0.7,
+   "f1": 0.7777777777777777
+  },
+  {
+   "k": "status_spk",
+   "n": 10,
+   "pr": 1,
+   "rc": 1,
+   "f1": 1
+  },
+  {
+   "k": "booking",
+   "n": 10,
+   "pr": 0.9090909090909091,
+   "rc": 1,
+   "f1": 0.9523809523809523
+  },
+  {
+   "k": "status_booking",
+   "n": 10,
+   "pr": 0.9,
+   "rc": 0.9,
+   "f1": 0.9
+  },
+  {
+   "k": "pengingat",
+   "n": 10,
+   "pr": 1,
+   "rc": 1,
+   "f1": 1
+  },
+  {
+   "k": "admin",
+   "n": 10,
+   "pr": 0.9090909090909091,
+   "rc": 1,
+   "f1": 0.9523809523809523
+  },
+  {
+   "k": "terima_kasih",
+   "n": 10,
+   "pr": 1,
+   "rc": 0.9,
+   "f1": 0.9473684210526316
+  },
+  {
+   "k": "luar_layanan",
+   "n": 10,
+   "pr": 0.8888888888888888,
+   "rc": 0.8,
+   "f1": 0.8421052631578948
+  }
+ ],
+ "salah": [
+  [
+   "P",
+   "salam",
+   "luar_layanan",
+   0
+  ],
+  [
+   "kl mau kredit bawa apa aja kak?",
+   "panduan",
+   "simulasi",
+   0.47
+  ],
+  [
+   "tahapnya gimana dari daftar sampe motor turun",
+   "panduan",
+   "harga",
+   0.26
+  ],
+  [
+   "dokumennya apa aja min",
+   "panduan",
+   "salam",
+   0.45
+  ],
+  [
+   "mau konfirm booking servis",
+   "status_booking",
+   "booking",
+   0.93
+  ],
+  [
+   "udah itu dulu aja",
+   "terima_kasih",
+   "status_booking",
+   0.39
+  ],
+  [
+   "ada loker ga di dealer",
+   "luar_layanan",
+   "admin",
+   0.7
+  ],
+  [
+   "bantuin bikin surat lamaran",
+   "luar_layanan",
+   "panduan",
+   0.27
+  ]
+ ],
+ "kemiripan": 0.6419482712276453
+}
